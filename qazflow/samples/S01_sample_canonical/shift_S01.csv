@@ -1,0 +1,2 @@
+shift_id;equipment_id;date;shift_start;shift_end;planned_time_min;ideal_cycle_s;total_count;good_count;scrap_count
+S01;ТПА-1;2026-11-20;08:00;15:30;450;15;1440;1368;72
